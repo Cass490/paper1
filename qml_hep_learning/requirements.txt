@@ -1,0 +1,19 @@
+# Minimal requirements for understanding the paper
+# Core dependencies only - NO JAX!
+
+# Essential packages
+numpy>=1.21
+matplotlib>=3.5
+scikit-learn>=1.1
+h5py>=3.6
+tqdm
+jupyter
+seaborn
+
+# Quantum ML (NO JAX - uses CUDA directly)
+pennylane>=0.33
+pennylane-lightning[gpu]>=0.33
+
+# Note: pennylane-lightning[gpu] provides 4-5x speedup with NVIDIA GPU
+# Requires: CUDA 11.8+ (install from nvidia.com)
+# If no GPU: Will automatically fall back to CPU (still works!)
